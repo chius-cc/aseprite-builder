@@ -9,7 +9,7 @@
 A reusable GitHub Actions workflow for building Aseprite on Windows x64 for personal use.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/chius-n/aseprite-builder/actions/workflows/build.yml/badge.svg)](https://github.com/chius-n/aseprite-builder/actions)
+[![CI](https://github.com/chius-cc/aseprite-builder/actions/workflows/build.yml/badge.svg)](https://github.com/chius-cc/aseprite-builder/actions)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4.svg?logo=windows&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Workflow-2088FF.svg?logo=githubactions&logoColor=white)
 
