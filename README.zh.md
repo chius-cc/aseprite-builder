@@ -9,7 +9,7 @@
 用于在 Windows x64 上通过 GitHub Actions 编译 Aseprite 的个人自建工作流。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/chius-me/aseprite-builder/actions/workflows/build.yml/badge.svg)](https://github.com/chius-me/aseprite-builder/actions)
+[![CI](https://github.com/chius-n/aseprite-builder/actions/workflows/build.yml/badge.svg)](https://github.com/chius-n/aseprite-builder/actions)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4.svg?logo=windows&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Workflow-2088FF.svg?logo=githubactions&logoColor=white)
 
